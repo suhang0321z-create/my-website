@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suhang's Digital Portfolio | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Information Systems Engineering</p>
+        <h1>Suhang's Digital Portfolio</h1>
+      </div>
+      <p class="header-note">Week 14 Web Development Project</p>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="trivia.html">Trivia</a>
+    </nav>
+
+    <div class="layout-grid">
+      <aside class="sidebar">
+        <h2>Useful Links</h2>
+        <ul class="link-list">
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">HTML Guide</a></li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">CSS Guide</a></li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">JavaScript Guide</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <section>
+          <p class="eyebrow">Portfolio</p>
+          <h2>Selected Projects and Creative Works</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No.</th>
+                  <th>Name</th>
+                  <th>Description</th>
+                  <th>Date</th>
+                  <th>Location</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Shopping Website</td>
+                  <td>Created an online shopping website using URL-based web resources and page navigation.</td>
+                  <td>Apr 2026</td>
+                  <td>Web Project</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>VR Game</td>
+                  <td>Developed a virtual reality game experience with Unity.</td>
+                  <td>May 2026</td>
+                  <td>Unity</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Android Mini Game</td>
+                  <td>Built a small mobile game using Android Studio.</td>
+                  <td>Jun 2026</td>
+                  <td>Android Studio</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Library Management System</td>
+                  <td>Programmed a Java system for managing books, users, and library records.</td>
+                  <td>Jul 2026</td>
+                  <td>Java</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Japanese Shaved Ice Model</td>
+                  <td>Designed a Japanese kakigori-style shaved ice model with Blender.</td>
+                  <td>Jul 2026</td>
+                  <td>Blender</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar contact-panel">
+        <h2>Contact Me</h2>
+        <form class="contact-form" novalidate>
+          <label for="portfolio-name">Name</label>
+          <input id="portfolio-name" name="name" type="text" required>
+
+          <label for="portfolio-email">Email</label>
+          <input id="portfolio-email" name="email" type="email" required>
+
+          <label for="portfolio-message">Message</label>
+          <textarea id="portfolio-message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Send Message</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <span>Created on July 14, 2026</span>
+      <span>
+        <a href="https://github.com/suhang0321z-create" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://suhang0321z-create.github.io/my-website/" target="_blank" rel="noopener">Website</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
